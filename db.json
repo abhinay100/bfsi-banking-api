@@ -1,0 +1,172 @@
+{
+  "users": [
+    {
+      "id": "user_123",
+      "name": "Rajesh Kumar",
+      "email": "rajesh.kumar@email.com",
+      "phoneNumber": "+91-9876543210",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.mock_token"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_001",
+      "accountNumber": "9876543210",
+      "accountType": "SAVINGS",
+      "balance": 125000.50,
+      "currency": "INR",
+      "accountHolderName": "Rajesh Kumar"
+    },
+    {
+      "id": "acc_002",
+      "accountNumber": "9876543211",
+      "accountType": "CURRENT",
+      "balance": 450000.75,
+      "currency": "INR",
+      "accountHolderName": "Rajesh Kumar"
+    },
+    {
+      "id": "acc_003",
+      "accountNumber": "9876543212",
+      "accountType": "FIXED_DEPOSIT",
+      "balance": 1000000.00,
+      "currency": "INR",
+      "accountHolderName": "Rajesh Kumar"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_001",
+      "accountId": "acc_001",
+      "amount": 5000.0,
+      "type": "CREDIT",
+      "description": "Salary Credit - December 2024",
+      "timestamp": 1732723200000,
+      "balance": 125000.50
+    },
+    {
+      "id": "txn_002",
+      "accountId": "acc_001",
+      "amount": 2500.0,
+      "type": "DEBIT",
+      "description": "Rent Payment",
+      "timestamp": 1732636800000,
+      "balance": 120000.50
+    },
+    {
+      "id": "txn_003",
+      "accountId": "acc_001",
+      "amount": 1500.0,
+      "type": "DEBIT",
+      "description": "Grocery - BigBazar",
+      "timestamp": 1732550400000,
+      "balance": 122500.50
+    },
+    {
+      "id": "txn_004",
+      "accountId": "acc_001",
+      "amount": 8000.0,
+      "type": "CREDIT",
+      "description": "Freelance Payment",
+      "timestamp": 1732377600000,
+      "balance": 124000.50
+    },
+    {
+      "id": "txn_005",
+      "accountId": "acc_001",
+      "amount": 3200.0,
+      "type": "DEBIT",
+      "description": "Mobile & Internet Bill",
+      "timestamp": 1732204800000,
+      "balance": 116000.50
+    },
+    {
+      "id": "txn_006",
+      "accountId": "acc_001",
+      "amount": 15000.0,
+      "type": "CREDIT",
+      "description": "Investment Returns",
+      "timestamp": 1732032000000,
+      "balance": 119200.50
+    },
+    {
+      "id": "txn_007",
+      "accountId": "acc_001",
+      "amount": 4500.0,
+      "type": "DEBIT",
+      "description": "Credit Card Bill Payment",
+      "timestamp": 1731427200000,
+      "balance": 104200.50
+    },
+    {
+      "id": "txn_101",
+      "accountId": "acc_002",
+      "amount": 50000.0,
+      "type": "CREDIT",
+      "description": "Business Income - Client Payment",
+      "timestamp": 1732723200000,
+      "balance": 450000.75
+    },
+    {
+      "id": "txn_102",
+      "accountId": "acc_002",
+      "amount": 25000.0,
+      "type": "DEBIT",
+      "description": "Office Supplies & Equipment",
+      "timestamp": 1732550400000,
+      "balance": 400000.75
+    },
+    {
+      "id": "txn_103",
+      "accountId": "acc_002",
+      "amount": 35000.0,
+      "type": "DEBIT",
+      "description": "Staff Salary - November",
+      "timestamp": 1732377600000,
+      "balance": 425000.75
+    },
+    {
+      "id": "txn_104",
+      "accountId": "acc_002",
+      "amount": 75000.0,
+      "type": "CREDIT",
+      "description": "Business Income - Project Completion",
+      "timestamp": 1732032000000,
+      "balance": 460000.75
+    },
+    {
+      "id": "txn_105",
+      "accountId": "acc_002",
+      "amount": 12000.0,
+      "type": "DEBIT",
+      "description": "Office Rent",
+      "timestamp": 1731427200000,
+      "balance": 385000.75
+    },
+    {
+      "id": "txn_201",
+      "accountId": "acc_003",
+      "amount": 1000000.0,
+      "type": "CREDIT",
+      "description": "Fixed Deposit - 5 Year Term @ 7.5% p.a.",
+      "timestamp": 1724947200000,
+      "balance": 1000000.0
+    },
+    {
+      "id": "txn_202",
+      "accountId": "acc_003",
+      "amount": 6250.0,
+      "type": "CREDIT",
+      "description": "Quarterly Interest Credit",
+      "timestamp": 1730217600000,
+      "balance": 1006250.0
+    }
+  ],
+  "transfers": [
+    {
+      "id": "1",
+      "success": true,
+      "transactionId": "txn_transfer_001"
+    }
+  ]
+}
